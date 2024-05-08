@@ -12,12 +12,14 @@ be the actual segment in the URL of the page.
 3. Add whatever you need to add for the component below to display
    the route parameter in the <h1>
 
+
      import { useParams } from "react-router-dom"
 
    function ProductDetail() {
         const { productId } = useParams()
-      return <h1>Product id is {productId}</h1>
+        return <h1>Product id is {productId}</h1>
    }
+
 
 ----------------------------
 
